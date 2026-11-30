@@ -63,7 +63,7 @@ Personal portfolio website and source code.
 <details>
 <summary><strong>Browse by language</strong></summary>
 
-[Python](https://github.com/Yashkaushik44?tab=repositories&language=python) · [C++](https://github.com/Yashkaushik44?tab=repositories&language=c%2B%2B) · [C](https://github.com/Yashkaushik44?tab=repositories&language=c) · [JavaScript](https://github.com/Yashkaushik44?tab=repositories&language=javascript) · [All languages](https://github.com/Yashkaushik44?tab=repositories)
+[Python](https://github.com/Yashkaushik44?tab=repositories&language=python) · [C++](https://github.com/Yashkaushik44?tab=repositories&language=c%2B%2B) · [C](https://github.com/Yashkaushik44?tab=repositories&language=c) · [All languages](https://github.com/Yashkaushik44?tab=repositories)
 
 </details>
 
