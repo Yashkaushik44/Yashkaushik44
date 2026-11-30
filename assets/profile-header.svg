@@ -1,30 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="title desc">
-<title id="title">Yash Kaushik — AI, software and systems</title>
-<desc id="desc">A compact technical identity banner with an abstract circuit and connected nodes.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+<title id="title">Welcome — Yash Kaushik</title>
+<desc id="desc">Animated name reveal on a midnight blue and teal technical banner.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#0a1119"/></linearGradient>
-  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#53c6b6"/><stop offset="1" stop-color="#78a9f8"/></linearGradient>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#213140" stroke-width="0.65" fill="none"/></pattern>
-  <clipPath id="bounds"><rect x="1" y="1" width="958" height="188" rx="15"/></clipPath>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1424"/><stop offset=".55" stop-color="#163044"/><stop offset="1" stop-color="#101a35"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#75eddb"/><stop offset="1" stop-color="#a1baff"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#59cbbc" stop-opacity=".18"/><stop offset="1" stop-color="#59cbbc" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94b9cf" stroke-opacity=".09"/></pattern>
+  <clipPath id="panel"><rect x="1" y="1" width="958" height="238" rx="18"/></clipPath>
 </defs>
-<rect x="1" y="1" width="958" height="188" rx="15" fill="url(#bg)" stroke="#34485a"/>
-<g clip-path="url(#bounds)">
-  <rect x="575" width="385" height="190" fill="url(#grid)" opacity=".64"/>
-  <path d="M575 0V190" stroke="#253646" stroke-dasharray="3 6"/>
-  <path d="M38 22H172" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="38" cy="22" r="3" fill="#53c6b6"/>
-  <text x="38" y="49" fill="#8facc2" font-family="monospace" font-size="13" letter-spacing="2">ENGINEERING / PORTFOLIO</text>
-  <text x="36" y="102" fill="#f0f6fc" font-family="system-ui, sans-serif" font-size="49" font-weight="700">Yash Kaushik</text>
-  <text x="38" y="135" fill="#99dacf" font-family="system-ui, sans-serif" font-size="21">AI · Software · Systems</text>
-  <text x="38" y="161" fill="#9aacbd" font-family="monospace" font-size="12">@Yashkaushik44</text>
-  <g fill="none" stroke="#3d7185" stroke-width="1.5">
-    <path d="M603 64H669L697 92H733 M603 128H659L697 92 M697 92V43H750 M697 92V149H750 M819 92H855V40H917 M819 92H855V151H917 M855 92H927"/>
-    <path d="M750 43H798L819 64 M750 149H798L819 120" stroke-dasharray="4 4"/>
-  </g>
-  <g fill="#101f2c" stroke="#73a5ba" stroke-width="1.6"><circle cx="603" cy="64" r="4"/><circle cx="603" cy="128" r="4"/><circle cx="697" cy="92" r="7"/><circle cx="750" cy="43" r="4"/><circle cx="750" cy="149" r="4"/><circle cx="917" cy="40" r="4"/><circle cx="917" cy="151" r="4"/><circle cx="927" cy="92" r="4"/></g>
-  <rect x="733" y="64" width="86" height="56" rx="8" fill="#112c35" stroke="url(#line)" stroke-width="1.7"/>
-  <text x="776" y="101" text-anchor="middle" fill="#d0f4ef" font-family="monospace" font-size="25" font-weight="bold">&lt;/&gt;</text>
-  <circle cx="697" cy="92" r="2.6" fill="#53c6b6"/>
-  <text x="931" y="174" text-anchor="end" fill="#8facc2" font-family="monospace" font-size="10" letter-spacing="1">BUILD / UNDERSTAND / REFINE</text>
+<style>
+  .name { animation: arrive 1.7s cubic-bezier(.2,.8,.2,1) both; }
+  .intro { animation: arrive 1.3s .5s ease-out both; }
+  .trace { stroke-dasharray: 5 9; animation: flow 5s linear infinite; }
+  .pulse { animation: pulse 3.5s ease-in-out infinite; }
+  @keyframes arrive { from { opacity: 0; transform: translateY(11px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes flow { to { stroke-dashoffset: -56; } }
+  @keyframes pulse { 0%,100% { opacity:.35; } 50% { opacity:1; } }
+  @media (prefers-reduced-motion: reduce) { .name,.intro,.trace,.pulse { animation:none; } }
+</style>
+<g clip-path="url(#panel)">
+<rect width="960" height="240" fill="url(#background)"/>
+<rect width="960" height="240" fill="url(#grid)"/>
+<ellipse cx="480" cy="80" rx="420" ry="180" fill="url(#halo)"/>
+<g fill="none" stroke="#5db5c7" stroke-width="1.2" opacity=".52">
+<path d="M0 49H110L144 83H211M0 104H59L102 147H187M0 185H128L174 139H218M749 83H816L850 49H960M773 147H858L901 104H960M742 139H786L832 185H960"/>
+<path class="trace" stroke="#a1f8e8" stroke-width="2" d="M0 49H110L144 83H211M0 185H128L174 139H218M749 83H816L850 49H960M742 139H786L832 185H960"/>
 </g>
+<g fill="#80e6d6">
+<circle class="pulse" cx="211" cy="83" r="3"/><circle cx="187" cy="147" r="2.5"/><circle class="pulse" cx="749" cy="83" r="3"/><circle cx="773" cy="147" r="2.5"/>
+</g>
+<g text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text class="intro" x="480" y="51" font-size="15" fill="#b3d0df" letter-spacing="3">HELLO, WORLD.</text>
+<text class="name" x="480" y="111" fill="url(#accent)" font-size="55" font-weight="750" letter-spacing="1.4">YASH KAUSHIK</text>
+<text class="intro" x="480" y="147" fill="#e0ecf8" font-size="21" font-weight="500">AI · Software Engineering · Systems</text>
+<text class="intro" x="480" y="177" fill="#a6becd" font-size="13">Building with curiosity. Engineering with purpose.</text>
+</g>
+<path d="M0 211Q120 188 240 210T480 210T720 210T960 210V240H0Z" fill="#0a1220" opacity=".76"/>
+<path d="M0 211Q120 188 240 210T480 210T720 210T960 210" fill="none" stroke="url(#accent)" stroke-opacity=".65"/>
+</g>
+<rect x="1" y="1" width="958" height="238" rx="18" fill="none" stroke="#3b536b"/>
 </svg>
