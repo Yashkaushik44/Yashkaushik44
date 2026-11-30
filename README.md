@@ -138,7 +138,7 @@ Documentation, open-source exploration and problem-solving.
 
 **Thanks for visiting.**
 
-[Explore my code](https://github.com/Yashkaushik44?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/yash-kaushik101)
+[Explore my code](https://github.com/Yashkaushik44?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/yash-kaushik101) · [Connect on X](https://x.com/yashkaushik_0_0)
 
 <sub>BUILD / UNDERSTAND / REFINE</sub>
 
