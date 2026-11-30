@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f1a,50:134e4a,100:1f6f78&height=220&section=header&text=YASH%20KAUSHIK&fontSize=52&fontColor=d6fff5&animation=fadeIn&fontAlignY=38&desc=AI%20Engineering%20%7C%20Software%20%26%20Systems&descAlignY=58&descAlign=50" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f1a,50:134e4a,100:1f6f78&height=220&section=header&text=YASH%20KAUSHIK&fontSize=52&fontColor=d6fff5&animation=fadeIn&fontAlignY=38&desc=AI%20Engineering%20%7C%20Software%20and%20Systems&descAlignY=58&descAlign=50" width="100%"/>
 
   [![Repositories](https://img.shields.io/badge/Explore_Repositories-164E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashkaushik44?tab=repositories)
   [![Portfolio](https://img.shields.io/badge/Portfolio-263A59?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://yashkaushik44.github.io/)
