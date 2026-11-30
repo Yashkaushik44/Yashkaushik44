@@ -57,7 +57,15 @@ BCA student exploring AI engineering, LLM applications and backend development t
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashkaushik44&layout=compact&theme=github_dark&hide_border=true" alt="Repository languages"/>
 </div>
 
-## 06 / Terminal moment
+## 06 / Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yashkaushik44/Yashkaushik44/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yashkaushik44/Yashkaushik44/output/github-contribution-grid-snake.svg"/>
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Yashkaushik44/Yashkaushik44/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+## 07 / Terminal moment
 
 ```text
 yash@fedora:~$ whoami
