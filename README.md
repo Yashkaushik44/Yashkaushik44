@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Hello, world. Yash Kaushik — AI, Software Engineering and Systems"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0b1f1a,50:134e4a,100:1f6f78&amp;height=220&amp;section=header&amp;text=YASH%20KAUSHIK&amp;fontSize=52&amp;fontColor=d6fff5&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=AI%20Engineering%20%7C%20Software%20%26%20Systems&amp;descAlignY=58&amp;descAlign=50" width="100%" alt="Yash Kaushik — AI Engineering | Software &amp; Systems"/>
 
   [![Repositories](https://img.shields.io/badge/Explore_Repositories-164E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashkaushik44?tab=repositories)
   [![Portfolio](https://img.shields.io/badge/Portfolio-263A59?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://yashkaushik44.github.io/)
