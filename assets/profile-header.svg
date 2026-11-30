@@ -1,42 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
-<title id="title">Welcome — Yash Kaushik</title>
-<desc id="desc">Animated name reveal on a midnight blue and teal technical banner.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title description">
+<title id="title">Yash Kaushik</title>
+<desc id="description">AI Engineering | Software &amp; Systems</desc>
 <defs>
-  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1424"/><stop offset=".55" stop-color="#163044"/><stop offset="1" stop-color="#101a35"/></linearGradient>
-  <linearGradient id="accent"><stop stop-color="#75eddb"/><stop offset="1" stop-color="#a1baff"/></linearGradient>
-  <radialGradient id="halo"><stop stop-color="#59cbbc" stop-opacity=".18"/><stop offset="1" stop-color="#59cbbc" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94b9cf" stroke-opacity=".09"/></pattern>
-  <clipPath id="panel"><rect x="1" y="1" width="958" height="238" rx="18"/></clipPath>
+  <linearGradient id="emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0b1f1a"/>
+    <stop offset="50%" stop-color="#134e4a"/>
+    <stop offset="100%" stop-color="#1f6f78"/>
+  </linearGradient>
 </defs>
 <style>
-  .name { animation: arrive 1.7s cubic-bezier(.2,.8,.2,1) both; }
-  .intro { animation: arrive 1.3s .5s ease-out both; }
-  .trace { stroke-dasharray: 5 9; animation: flow 5s linear infinite; }
-  .pulse { animation: pulse 3.5s ease-in-out infinite; }
-  @keyframes arrive { from { opacity: 0; transform: translateY(11px); } to { opacity: 1; transform: translateY(0); } }
-  @keyframes flow { to { stroke-dashoffset: -56; } }
-  @keyframes pulse { 0%,100% { opacity:.35; } 50% { opacity:1; } }
-  @media (prefers-reduced-motion: reduce) { .name,.intro,.trace,.pulse { animation:none; } }
+  .name { animation: reveal 1.8s ease-in-out both; }
+  .subtitle { animation: reveal 1.6s .2s ease-in-out both; }
+  @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .name,.subtitle { animation: none; } }
 </style>
-<g clip-path="url(#panel)">
-<rect width="960" height="240" fill="url(#background)"/>
-<rect width="960" height="240" fill="url(#grid)"/>
-<ellipse cx="480" cy="80" rx="420" ry="180" fill="url(#halo)"/>
-<g fill="none" stroke="#5db5c7" stroke-width="1.2" opacity=".52">
-<path d="M0 49H110L144 83H211M0 104H59L102 147H187M0 185H128L174 139H218M749 83H816L850 49H960M773 147H858L901 104H960M742 139H786L832 185H960"/>
-<path class="trace" stroke="#a1f8e8" stroke-width="2" d="M0 49H110L144 83H211M0 185H128L174 139H218M749 83H816L850 49H960M742 139H786L832 185H960"/>
+<path d="M0 0H960V165C780 255 650 110 480 167S155 225 0 166Z" fill="url(#emerald)"/>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#d6fff5">
+  <text class="name" x="480" y="84" font-size="52" font-weight="700">YASH KAUSHIK</text>
+  <text class="subtitle" x="480" y="128" font-size="20">AI Engineering | Software &amp; Systems</text>
 </g>
-<g fill="#80e6d6">
-<circle class="pulse" cx="211" cy="83" r="3"/><circle cx="187" cy="147" r="2.5"/><circle class="pulse" cx="749" cy="83" r="3"/><circle cx="773" cy="147" r="2.5"/>
-</g>
-<g text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<text class="intro" x="480" y="51" font-size="15" fill="#b3d0df" letter-spacing="3">HELLO, WORLD.</text>
-<text class="name" x="480" y="111" fill="url(#accent)" font-size="55" font-weight="750" letter-spacing="1.4">YASH KAUSHIK</text>
-<text class="intro" x="480" y="147" fill="#e0ecf8" font-size="21" font-weight="500">AI · Software Engineering · Systems</text>
-<text class="intro" x="480" y="177" fill="#a6becd" font-size="13">Building with curiosity. Engineering with purpose.</text>
-</g>
-<path d="M0 211Q120 188 240 210T480 210T720 210T960 210V240H0Z" fill="#0a1220" opacity=".76"/>
-<path d="M0 211Q120 188 240 210T480 210T720 210T960 210" fill="none" stroke="url(#accent)" stroke-opacity=".65"/>
-</g>
-<rect x="1" y="1" width="958" height="238" rx="18" fill="none" stroke="#3b536b"/>
 </svg>
