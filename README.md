@@ -1,84 +1,74 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:245b83&height=180&section=header&text=Yash%20Kaushik&fontSize=48&fontColor=e6edf3" alt="Yash Kaushik"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+LLM+Engineering;Python+%7C+Backend+Development;Learning.+Building.+Improving." alt="AI and LLM Engineering"/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yash-kaushik101)
-[![GitHub](https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&logo=github)](https://github.com/Yashkaushik44)
+  <img src="./assets/profile-header.svg" width="100%" alt="Yash Kaushik — AI, Software and Systems"/>
+  <br/>
+  <a href="https://github.com/Yashkaushik44?tab=repositories"><strong>Repositories</strong></a> &nbsp; / &nbsp;
+  <a href="https://yashkaushik44.github.io/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/yash-kaushik101">LinkedIn</a>
 </div>
 
-## 01 / About me
+## About
 
-BCA student exploring AI engineering, LLM applications and backend development through practical projects and technical documentation.
+My interests lie at the intersection of artificial intelligence, software engineering and practical problem-solving. I value understanding fundamentals, writing maintainable software and documenting knowledge in a way others can use.
 
-- Current focus: Python, RAG and backend APIs.
-- Exploring: Agentic AI and production-ready AI systems.
-- Long-term direction: Forward Deployed AI Engineering.
+## Repository directory
 
-## 02 / What I build
+[**Browse all repositories ↗**](https://github.com/Yashkaushik44?tab=repositories) · [Recently updated ↗](https://github.com/Yashkaushik44?tab=repositories&sort=updated) · [Most starred ↗](https://github.com/Yashkaushik44?tab=repositories&sort=stargazers)
 
-| Area | Work |
+### Selected collections
+
+| Repository | What you'll find |
 | :--- | :--- |
-| LLM applications | PDF-based RAG experiments and retrieval pipelines |
-| Backend development | Python and FastAPI applications |
-| Software development | C, C++ and Python projects |
-| Learning in public | Technical notes, examples and programming exercises |
+| [**Python**](https://github.com/Yashkaushik44/Python-journey-from-basic-to-advance.) | Programming concepts, technical notes and examples |
+| [**C++**](https://github.com/Yashkaushik44/Cpp-journey-from-basic-to-advance) | Language concepts and software fundamentals |
+| [**C**](https://github.com/Yashkaushik44/30_days_of_C_programming_language) | Programming foundations and practice |
+| [**Portfolio**](https://github.com/Yashkaushik44/Yashkaushik44.github.io) | Personal portfolio source code |
 
-## 03 / Tech stack
+<details>
+<summary><strong>Explore repositories by language</strong></summary>
 
-**Languages**
+<br/>
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,bash" alt="Python, C, C++, Bash"/>
+[Python](https://github.com/Yashkaushik44?tab=repositories&language=python) · [C++](https://github.com/Yashkaushik44?tab=repositories&language=c%2B%2B) · [C](https://github.com/Yashkaushik44?tab=repositories&language=c) · [JavaScript](https://github.com/Yashkaushik44?tab=repositories&language=javascript) · [TypeScript](https://github.com/Yashkaushik44?tab=repositories&language=typescript) · [All languages](https://github.com/Yashkaushik44?tab=repositories)
 
-**AI and backend — tools I have worked with**
+</details>
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+## Engineering interests
 
-**Development environment**
-
-<img src="https://skillicons.dev/icons?i=linux,git,github,neovim,vscode" alt="Linux, Git, GitHub, Neovim, VS Code ecosystem"/>
-
-## 04 / Projects and learning
-
-| Series | Description |
+| Domain | Areas of interest |
 | :--- | :--- |
-| [C programming](https://github.com/Yashkaushik44?tab=repositories&q=C) | Fundamentals and terminal applications |
-| [Python](https://github.com/Yashkaushik44?tab=repositories&q=Python) | Technical notes, examples and problem solving |
-| [C++](https://github.com/Yashkaushik44?tab=repositories&q=Cpp) | Language fundamentals and object-oriented programming |
+| Artificial intelligence | LLMs, retrieval, agents and applied AI systems |
+| Software engineering | Programming fundamentals, APIs, backend architecture and maintainability |
+| Systems and tooling | Linux, developer tools, automation and reproducible workflows |
+| Technical knowledge | Documentation, open-source exploration and problem-solving |
 
-## 05 / GitHub activity
+## Tools and technologies
 
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yashkaushik44&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashkaushik44&layout=compact&theme=github_dark&hide_border=true" alt="Repository languages"/>
-</div>
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,linux,git,github,neovim,fastapi" alt="Python, C, C++, Linux, Git, GitHub, Neovim and FastAPI"/>
+</p>
 
-## 06 / Contribution snake
+<sub>A selection of tools used across my work; not an exhaustive skills inventory.</sub>
+
+## Engineering principles
+
+```text
+01  Understand the problem before choosing the technology.
+02  Prefer clarity and maintainability over unnecessary complexity.
+03  Build, test, document and iterate.
+```
+
+## GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yashkaushik44/Yashkaushik44/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yashkaushik44/Yashkaushik44/output/github-contribution-grid-snake.svg"/>
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Yashkaushik44/Yashkaushik44/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" alt="Animated GitHub contribution history" src="https://raw.githubusercontent.com/Yashkaushik44/Yashkaushik44/output/github-contribution-grid-snake.svg"/>
 </picture>
 
-## 07 / Terminal moment
+[View contribution activity and pinned projects ↗](https://github.com/Yashkaushik44?tab=overview)
 
-```text
-yash@fedora:~$ whoami
-BCA student | AI & LLM enthusiast
-
-yash@fedora:~$ current_focus
-Python / RAG / Backend engineering
-
-yash@fedora:~$ status
-Learning. Building. Improving.
-```
+---
 
 <div align="center">
-<strong>Consistency compounds.</strong>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:245b83&height=100&section=footer" alt=""/>
+  <sub>BUILD / UNDERSTAND / REFINE</sub>
 </div>
