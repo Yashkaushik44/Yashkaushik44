@@ -1,0 +1,57 @@
+name: Render approved emerald header
+on:
+  push:
+    branches: [render-emerald-header]
+    paths: ['.github/workflows/render-emerald-header.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libcairo2 fonts-liberation
+          python -m pip install 'Pillow==12.3.0' 'CairoSVG==2.8.2'
+      - name: Render approved animation
+        run: |
+          python - <<'PY'
+          import math, io
+          from PIL import Image
+          import cairosvg
+          frames=[]
+          for i in range(72):
+              t=2*math.pi*i/72
+              a=(1-math.cos(t))/2
+              def m(x,y):return round(x+(y-x)*a,2)
+              path=f'M0 0H960V{m(165,178)}C780 {m(255,125)} 650 {m(110,230)} 480 {m(167,177)}S155 {m(225,120)} 0 {m(166,179)}Z'
+              cx=480+230*math.sin(t)
+              shine=0.5+0.46*math.sin(t*2)
+              svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230"><defs>
+              <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1f1a"/><stop offset=".5" stop-color="#134e4a"/><stop offset="1" stop-color="#1f6f78"/></linearGradient>
+              <linearGradient id="shine" x1="0" x2="1"><stop stop-color="#b7e9dc"/><stop offset="{max(0,shine-.17):.3f}" stop-color="#b7e9dc"/><stop offset="{shine:.3f}" stop-color="#ffffff"/><stop offset="{min(1,shine+.17):.3f}" stop-color="#b7e9dc"/><stop offset="1" stop-color="#b7e9dc"/></linearGradient>
+              <radialGradient id="glow"><stop stop-color="#5eead4" stop-opacity=".27"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient><clipPath id="wave"><path d="{path}"/></clipPath></defs>
+              <path d="{path}" fill="url(#bg)"/><ellipse clip-path="url(#wave)" cx="{cx}" cy="85" rx="280" ry="85" fill="url(#glow)"/>
+              <g text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif"><text x="480" y="84" fill="url(#shine)" font-size="52" font-weight="700">YASH KAUSHIK</text><text x="480" y="128" fill="#d6fff5" font-size="20">AI Engineering | Software &amp; Systems</text></g></svg>'''
+              img=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode()))).convert('RGBA')
+              alpha=img.getchannel('A')
+              p=img.convert('RGB').quantize(colors=255,method=Image.Quantize.MEDIANCUT,dither=Image.Dither.NONE)
+              pal=p.getpalette();p.putpalette(pal[:765]+[0,0,0]);p.paste(255,mask=alpha.point(lambda x:255 if x<128 else 0));p.info['transparency']=255
+              frames.append(p)
+          frames[0].save('assets/profile-header.gif',save_all=True,append_images=frames[1:],duration=125,loop=0,transparency=255,disposal=2,optimize=False)
+          with Image.open('assets/profile-header.gif') as g:
+              assert g.size == (960,230) and g.n_frames == 72 and g.info['loop'] == 0
+              print(g.size,g.n_frames,g.info['loop'])
+          PY
+      - name: Store rendered header on temporary branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/profile-header.gif
+          git commit -m "Render approved animated emerald GIF"
+          git push origin HEAD:render-emerald-header
