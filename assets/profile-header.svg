@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="title desc">
+<title id="title">Yash Kaushik — AI, software and systems</title>
+<desc id="desc">A compact technical identity banner with an abstract circuit and connected nodes.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#0a1119"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#53c6b6"/><stop offset="1" stop-color="#78a9f8"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#213140" stroke-width="0.65" fill="none"/></pattern>
+  <clipPath id="bounds"><rect x="1" y="1" width="958" height="188" rx="15"/></clipPath>
+</defs>
+<rect x="1" y="1" width="958" height="188" rx="15" fill="url(#bg)" stroke="#34485a"/>
+<g clip-path="url(#bounds)">
+  <rect x="575" width="385" height="190" fill="url(#grid)" opacity=".64"/>
+  <path d="M575 0V190" stroke="#253646" stroke-dasharray="3 6"/>
+  <path d="M38 22H172" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="38" cy="22" r="3" fill="#53c6b6"/>
+  <text x="38" y="49" fill="#8facc2" font-family="monospace" font-size="13" letter-spacing="2">ENGINEERING / PORTFOLIO</text>
+  <text x="36" y="102" fill="#f0f6fc" font-family="system-ui, sans-serif" font-size="49" font-weight="700">Yash Kaushik</text>
+  <text x="38" y="135" fill="#99dacf" font-family="system-ui, sans-serif" font-size="21">AI · Software · Systems</text>
+  <text x="38" y="161" fill="#9aacbd" font-family="monospace" font-size="12">@Yashkaushik44</text>
+  <g fill="none" stroke="#3d7185" stroke-width="1.5">
+    <path d="M603 64H669L697 92H733 M603 128H659L697 92 M697 92V43H750 M697 92V149H750 M819 92H855V40H917 M819 92H855V151H917 M855 92H927"/>
+    <path d="M750 43H798L819 64 M750 149H798L819 120" stroke-dasharray="4 4"/>
+  </g>
+  <g fill="#101f2c" stroke="#73a5ba" stroke-width="1.6"><circle cx="603" cy="64" r="4"/><circle cx="603" cy="128" r="4"/><circle cx="697" cy="92" r="7"/><circle cx="750" cy="43" r="4"/><circle cx="750" cy="149" r="4"/><circle cx="917" cy="40" r="4"/><circle cx="917" cy="151" r="4"/><circle cx="927" cy="92" r="4"/></g>
+  <rect x="733" y="64" width="86" height="56" rx="8" fill="#112c35" stroke="url(#line)" stroke-width="1.7"/>
+  <text x="776" y="101" text-anchor="middle" fill="#d0f4ef" font-family="monospace" font-size="25" font-weight="bold">&lt;/&gt;</text>
+  <circle cx="697" cy="92" r="2.6" fill="#53c6b6"/>
+  <text x="931" y="174" text-anchor="end" fill="#8facc2" font-family="monospace" font-size="10" letter-spacing="1">BUILD / UNDERSTAND / REFINE</text>
+</g>
+</svg>
