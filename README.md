@@ -4,7 +4,7 @@
   [![Repositories](https://img.shields.io/badge/Explore_Repositories-164E63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yashkaushik44?tab=repositories)
   [![Portfolio](https://img.shields.io/badge/Portfolio-263A59?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://yashkaushik44.github.io/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-kaushik101)
-  [![X](https://img.shields.io/badge/111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yashkaushik_0_0)
+  [![X](https://img.shields.io/badge/%20-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yashkaushik_0_0)
 </div>
 
 ## Welcome to my GitHub
