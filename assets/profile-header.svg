@@ -1,22 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title description">
 <title id="title">Yash Kaushik</title>
 <desc id="description">AI Engineering | Software &amp; Systems</desc>
 <defs>
-  <linearGradient id="emerald" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#0b1f1a"/>
-    <stop offset="50%" stop-color="#134e4a"/>
-    <stop offset="100%" stop-color="#1f6f78"/>
+  <linearGradient id="emeraldBG" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#0b1f1a"/>
+    <stop offset=".5" stop-color="#134e4a"/>
+    <stop offset="1" stop-color="#1f6f78"/>
   </linearGradient>
+  <linearGradient id="nameShine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#b7e9dc"/>
+    <stop offset=".45" stop-color="#e8fff9"/>
+    <stop offset=".55" stop-color="#ffffff"/>
+    <stop offset="1" stop-color="#b7e9dc"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+  <radialGradient id="ambient">
+    <stop stop-color="#5eead4" stop-opacity=".27"/>
+    <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="bounds"><rect width="960" height="230"/></clipPath>
 </defs>
-<style>
-  .name { animation: reveal 1.8s ease-in-out both; }
-  .subtitle { animation: reveal 1.6s .2s ease-in-out both; }
-  @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
-  @media (prefers-reduced-motion: reduce) { .name,.subtitle { animation: none; } }
-</style>
-<path d="M0 0H960V165C780 255 650 110 480 167S155 225 0 166Z" fill="url(#emerald)"/>
-<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#d6fff5">
-  <text class="name" x="480" y="84" font-size="52" font-weight="700">YASH KAUSHIK</text>
-  <text class="subtitle" x="480" y="128" font-size="20">AI Engineering | Software &amp; Systems</text>
+<g clip-path="url(#bounds)">
+  <path d="M0 0H960V165C780 255 650 110 480 167S155 225 0 166Z" fill="url(#emeraldBG)">
+    <animate attributeName="d" values="M0 0H960V165C780 255 650 110 480 167S155 225 0 166Z;M0 0H960V178C780 125 650 230 480 177S155 120 0 179Z;M0 0H960V165C780 255 650 110 480 167S155 225 0 166Z" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <ellipse cx="480" cy="85" rx="280" ry="85" fill="url(#ambient)">
+    <animate attributeName="cx" values="250;710;250" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="480" y="84" fill="url(#nameShine)" font-size="52" font-weight="700">YASH KAUSHIK<animate attributeName="opacity" values="0;1" dur="1.5s" fill="freeze"/></text>
+    <text x="480" y="128" fill="#d6fff5" font-size="20">AI Engineering | Software &amp; Systems<animate attributeName="opacity" values="0;1" begin=".4s" dur="1.5s" fill="freeze"/></text>
+  </g>
 </g>
 </svg>
