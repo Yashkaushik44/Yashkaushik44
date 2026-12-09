@@ -110,11 +110,26 @@ Documentation, open-source exploration and problem-solving.
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,bash" alt="Python, C, C++, Bash"/>
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python"/><br/><sub><b>Python</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C"/><br/><sub><b>C</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++"/><br/><sub><b>C++</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash"/><br/><sub><b>Bash</b></sub></td>
+  </tr>
+</table>
 
 **Backend & development tools**
 
-<img src="https://skillicons.dev/icons?i=fastapi,linux,git,github,neovim" alt="FastAPI, Linux, Git, GitHub, Neovim"/>
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI"/><br/><sub><b>FastAPI</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git"/><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=neovim" width="48" height="48" alt="Neovim"/><br/><sub><b>Neovim</b></sub></td>
+  </tr>
+</table>
 
 <sub>A selection of tools used across my work.</sub>
 
