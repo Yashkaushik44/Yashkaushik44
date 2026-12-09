@@ -115,7 +115,6 @@ Documentation, open-source exploration and problem-solving.
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python"/><br/><sub><b>Python</b></sub></td>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C"/><br/><sub><b>C</b></sub></td>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++"/><br/><sub><b>C++</b></sub></td>
-    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash"/><br/><sub><b>Bash</b></sub></td>
   </tr>
 </table>
 
