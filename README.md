@@ -119,6 +119,34 @@ Documentation, open-source exploration and problem-solving.
   </tr>
 </table>
 
+**AI & LLM Engineering**
+
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/langchain-color.svg" width="48" alt="LangChain"/><br/><sub><b>LangChain</b></sub></td>
+    <td align="center" width="80"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/huggingface-color.svg" width="48" alt="Hugging Face"/><br/><sub><b>Hugging Face</b></sub></td>
+    <td align="center" width="80"><img src="https://raw.githubusercontent.com/ln-dev7/logos-apps/master/logos/groq.svg" width="48" alt="Groq"/><br/><sub><b>Groq</b></sub></td>
+    <td align="center" width="80"><img src="https://raw.githubusercontent.com/huggingface/sentence-transformers/main/docs/img/logo.svg" width="48" alt="Sentence Transformers"/><br/><sub><b>Sentence Transformers</b></sub></td>
+  </tr>
+</table>
+
+**Vector Databases**
+
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://raw.githubusercontent.com/ln-dev7/logos-apps/master/logos/chroma.svg" width="48" alt="ChromaDB"/><br/><sub><b>ChromaDB</b></sub></td>
+  </tr>
+</table>
+
+**Document & Image Processing**
+
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/unstructured-color.svg" width="48" alt="Unstructured"/><br/><sub><b>Unstructured</b></sub></td>
+    <td align="center" width="80"><img src="https://python-pillow.org/assets/images/pillow-logo.png" width="48" alt="Pillow"/><br/><sub><b>Pillow</b></sub></td>
+  </tr>
+</table>
+
 **Backend & development tools**
 
 <table>
