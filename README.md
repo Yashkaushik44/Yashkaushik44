@@ -5,6 +5,7 @@
   [![Portfolio](https://img.shields.io/badge/Portfolio-263A59?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://yashkaushik44.github.io/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-kaushik101)
   [![X](https://img.shields.io/badge/%20-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yashkaushik_0_0)
+  [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashkaushik159@gmail.com)
 </div>
 
 ## Welcome to my GitHub
@@ -152,7 +153,7 @@ Documentation, open-source exploration and problem-solving.
 
 **Thanks for visiting.**
 
-[Explore my code](https://github.com/Yashkaushik44?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/yash-kaushik101) · [Connect on X](https://x.com/yashkaushik_0_0)
+[Explore my code](https://github.com/Yashkaushik44?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/yash-kaushik101) · [Connect on X](https://x.com/yashkaushik_0_0) · [Email me](mailto:yashkaushik159@gmail.com)
 
 <sub>BUILD / UNDERSTAND / REFINE</sub>
 
