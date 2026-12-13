@@ -16,57 +16,12 @@ This profile is a gateway to my code, experiments and documentation. Feel free t
 
 ## Explore my repositories
 
-**[Browse all repositories →](https://github.com/Yashkaushik44?tab=repositories)** · [Recently updated](https://github.com/Yashkaushik44?tab=repositories&sort=updated) · [Most starred](https://github.com/Yashkaushik44?tab=repositories&sort=stargazers)
+[**Browse all repositories →**](https://github.com/Yashkaushik44?tab=repositories) · [Recently updated →](https://github.com/Yashkaushik44?tab=repositories&sort=updated)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Start with **Recently updated** to see what I’m working on now. Use the language filter in **Repositories** if you want to explore a specific stack.
 
-### <a href="https://github.com/Yashkaushik44/Python-journey-from-basic-to-advance."><img src="https://skillicons.dev/icons?i=python" width="25" alt=""/> Python</a>
-
-Programming concepts, technical notes and examples.
-
-[Open repository →](https://github.com/Yashkaushik44/Python-journey-from-basic-to-advance.)
-
-</td>
-<td width="50%" valign="top">
-
-### <a href="https://github.com/Yashkaushik44/Cpp-journey-from-basic-to-advance"><img src="https://skillicons.dev/icons?i=cpp" width="25" alt=""/> C++</a>
-
-Language concepts and software fundamentals.
-
-[Open repository →](https://github.com/Yashkaushik44/Cpp-journey-from-basic-to-advance)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### <a href="https://github.com/Yashkaushik44/30_days_of_C_programming_language"><img src="https://skillicons.dev/icons?i=c" width="25" alt=""/> C</a>
-
-Programming foundations and practice.
-
-[Open repository →](https://github.com/Yashkaushik44/30_days_of_C_programming_language)
-
-</td>
-<td valign="top">
-
-### <a href="https://github.com/Yashkaushik44/Yashkaushik44.github.io">Portfolio</a>
-
-Personal portfolio website and source code.
-
-[Open repository →](https://github.com/Yashkaushik44/Yashkaushik44.github.io) · [Visit website](https://yashkaushik44.github.io/)
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><strong>Browse by language</strong></summary>
-
-[Python](https://github.com/Yashkaushik44?tab=repositories&language=python) · [C++](https://github.com/Yashkaushik44?tab=repositories&language=c%2B%2B) · [C](https://github.com/Yashkaushik44?tab=repositories&language=c) · [All languages](https://github.com/Yashkaushik44?tab=repositories)
-
-</details>
+- **Projects:** Open the README for the problem and setup, then follow how the code turns an input into a result.
+- **Notes and practice:** Browse the worked examples for the concepts behind the projects, from programming fundamentals to AI and retrieval.
 
 ## Engineering interests
 
