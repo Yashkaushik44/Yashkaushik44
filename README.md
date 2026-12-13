@@ -31,7 +31,7 @@ Start with **Recently updated** to see what I’m working on now. Use the langua
 
 **01 — Artificial intelligence**
 
-LLMs, retrieval, agents and applied AI systems.
+LLMs, retrieval, agents, agentic AI and applied AI systems.
 
 </td>
 <td width="50%" valign="top">
