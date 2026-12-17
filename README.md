@@ -16,16 +16,12 @@ This profile is a gateway to my code, experiments and documentation. Feel free t
 
 ## Explore my repositories
 
-My four featured builds. Start with the two RAG projects for applied AI, or jump to the Python and C applications.
+[**Browse all repositories →**](https://github.com/Yashkaushik44?tab=repositories) · [Recently updated →](https://github.com/Yashkaushik44?tab=repositories&sort=updated)
 
-| Project | What it does |
-| --- | --- |
-| [Multimodal PDF QA RAG](https://github.com/Yashkaushik44/multimodal-pdf-rag) | Ask questions about PDF text, tables, and figures, and open the original images from the terminal. |
-| [Notes QA RAG](https://github.com/Yashkaushik44/single-model-rag-project) | Query local Markdown notes through FastAPI, with NumPy cosine-similarity retrieval and Ollama. |
-| [Employee & Payroll Management](https://github.com/Yashkaushik44/company-employee-payroll-system) | Manage employee records, departments, and payroll from a Python command-line app. |
-| [Hotel Management](https://github.com/Yashkaushik44/hotel-management-system) | Add, list, search, and check out guest records in a modular C terminal app built with CMake. |
+Start with **Recently updated** to see what I’m working on now. Use the language filter in **Repositories** if you want to explore a specific stack.
 
-[Browse all repositories →](https://github.com/Yashkaushik44?tab=repositories) · [Recently updated →](https://github.com/Yashkaushik44?tab=repositories&sort=updated)
+- **Projects:** Open the README for the problem and setup, then follow how the code turns an input into a result.
+- **Notes and practice:** Browse the worked examples for the concepts behind the projects, from programming fundamentals to AI and retrieval.
 
 ## Engineering interests
 
