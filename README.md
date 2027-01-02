@@ -12,7 +12,7 @@
 
 I’m interested in the intersection of artificial intelligence, software engineering and practical problem-solving. I enjoy understanding how things work, building maintainable systems and sharing technical knowledge.
 
-This profile is a gateway to my code, experiments and documentation. Feel free to explore.
+I currently build multimodal RAG applications, agentic AI workflows and Python APIs, with a focus on practical reliability, evidence and evaluation. I'm a first-semester BCA student at IGNOU, based in New Delhi, and open to applied AI engineering, agentic AI and AI automation internships.
 
 ## Explore my repositories
 
@@ -31,7 +31,7 @@ Start with **Recently updated** to see what I’m working on now. Use the langua
 
 **01 — Artificial intelligence**
 
-LLMs, retrieval, agents, agentic AI and applied AI systems.
+LLMs, multimodal RAG, agentic AI, AI automation, prompt engineering and LLM evaluation.
 
 </td>
 <td width="50%" valign="top">
@@ -47,7 +47,7 @@ Programming fundamentals, APIs, architecture and maintainability.
 
 **03 — Systems & tooling**
 
-Linux, automation and reproducible development workflows.
+Linux, Docker, n8n, SQL and reproducible development workflows.
 
 </td>
 <td valign="top">
@@ -71,6 +71,7 @@ Documentation, open-source exploration and problem-solving.
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python"/><br/><sub><b>Python</b></sub></td>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C"/><br/><sub><b>C</b></sub></td>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++"/><br/><sub><b>C++</b></sub></td>
+    <td align="center" width="80"><img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL"/><br/><sub><b>SQL</b></sub></td>
   </tr>
 </table>
 
@@ -84,6 +85,19 @@ Documentation, open-source exploration and problem-solving.
     <td align="center" width="80"><img src="https://raw.githubusercontent.com/huggingface/sentence-transformers/main/docs/img/logo.svg" width="48" alt="Sentence Transformers"/><br/><sub><b>Sentence Transformers</b></sub></td>
   </tr>
 </table>
+
+**Agentic AI & Automation**
+
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="48" height="48" alt="n8n"/><br/><sub><b>n8n</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
+    <td align="center" width="80"><img src="https://cdn.simpleicons.org/searxng/3050FF" width="48" height="48" alt="SearXNG"/><br/><sub><b>SearXNG</b></sub></td>
+    <td align="center" width="80"><img src="https://cdn.simpleicons.org/ollama/7D8B83" width="48" height="48" alt="Ollama"/><br/><sub><b>Ollama</b></sub></td>
+  </tr>
+</table>
+
+Agentic workflows · AI automation · Prompt engineering · LLM evaluation · Software testing
 
 **Vector Databases**
 
@@ -102,6 +116,20 @@ Documentation, open-source exploration and problem-solving.
   </tr>
 </table>
 
+**Python, Backend & Databases**
+
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
+    <td align="center" width="80"><img src="https://cdn.simpleicons.org/pydantic/E92063" width="48" height="48" alt="Pydantic"/><br/><sub><b>Pydantic</b></sub></td>
+    <td align="center" width="80"><img src="https://img.shields.io/badge/Uvicorn-499848?style=flat-square" alt="Uvicorn"/><br/><sub><b>Uvicorn</b></sub></td>
+    <td align="center" width="80"><img src="https://cdn.simpleicons.org/numpy/4D77CF" width="48" height="48" alt="NumPy"/><br/><sub><b>NumPy</b></sub></td>
+    <td align="center" width="80"><img src="https://cdn.simpleicons.org/pandas/7397CF" width="48" height="48" alt="pandas"/><br/><sub><b>pandas</b></sub></td>
+  </tr>
+</table>
+
+REST APIs · JSON · Requests · SQL · RDBMS · Object-oriented programming
+
 **Backend & development tools**
 
 <table>
@@ -117,6 +145,12 @@ Documentation, open-source exploration and problem-solving.
 <sub>A selection of tools used across my work.</sub>
 
 </div>
+
+## Recent project work
+
+- **Incident Investigator:** 23-node n8n agentic automation workflow turning a single software error form into an evidence-backed troubleshooting report. 112 cases passed in my own test environment across validation, security, extraction, evidence integrity and failure handling. [Portfolio walkthrough →](https://yashkaushik44.github.io/#projects)
+- **[Multimodal PDF RAG](https://github.com/Yashkaushik44/multimodal-pdf-rag):** retrieves original text, tables and figures through LangChain and ChromaDB; opens PDF images in the user's default image viewer.
+- **[Local Notes RAG](https://github.com/Yashkaushik44/single-model-rag-project):** context-grounded Markdown question answering with Ollama, FastAPI and Pydantic.
 
 ## Engineering philosophy
 
